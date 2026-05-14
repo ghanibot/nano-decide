@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "nano-decide"
+version = "0.1.0"
+description = "Human-in-the-loop decision queue for nano-eco — agents ask, humans approve."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+nano-decide = "nano_decide.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nano_decide*"]
